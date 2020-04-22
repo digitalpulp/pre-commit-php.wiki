@@ -5,7 +5,7 @@ Here's how you can set this up for your own project:
 1. [Install pre-commit](https://pre-commit.com/#installation).  pre-commit is written in Python and requires Python 3.7.  The linked installation instructions detail how you can use `homebrew` on macOS or `pip` in any operating system to install pre-commit.
     * `pip install pre-commit`
     * `homebrew install pre-commit`
-1. Add phpstan and the deprecation rules to your codebase via composer: `composer require mglaman/phpstan-drupal-deprecations`
+1. Add phpstan and the deprecation rules to your codebase via composer: `composer require --dev mglaman/phpstan-drupal-deprecations`
 1. Configure PHPStan by creating a file named `phpstan.neon` in the root of your project that loads the deprecation check:
 
    ```yaml
