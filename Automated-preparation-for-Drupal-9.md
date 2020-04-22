@@ -57,7 +57,7 @@ Note: Using configuration file /Users/shawnduncan/DockerSites/test/phpstan.neon.
 Errors detected by PHPStan...
 ────────────────────────────────────────────────────────────────────────────────
  ------ -------------------------------------------------------
-  Line
+  Line   modules/custom/bad/bad.module
  ------ -------------------------------------------------------
   18     Call to deprecated function node_load():
          in drupal:8.0.0 and is removed from drupal:9.0.0. Use
